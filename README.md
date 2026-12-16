@@ -11,4 +11,4 @@
 
 ## Самостоятельные работы >:/
 
-- [Первая](/Independent%20Assignments/Task1.md)
+- [Первая](/IndependentAssignments/Task1.md)
