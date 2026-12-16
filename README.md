@@ -9,6 +9,8 @@
 
 - [Первая](/Homeworks/Homework1.md)
 
+- [Вторая](/Homeworks/Homework2.md)
+
 ## Самостоятельные работы >:/
 
 - [Первая](/IndependentAssignments/Task1.md)
